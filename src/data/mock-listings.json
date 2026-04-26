@@ -1,0 +1,383 @@
+[
+  {
+    "mlsId": "DCDC2401001",
+    "listPrice": 1395000,
+    "listedDate": "2026-04-25",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2400, "type": "Townhome" },
+    "address": {
+      "full": "412 Capitol Hill Place SE, Capitol Hill",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20003"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1583608205776-bfb35f0d9f83?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401002",
+    "listPrice": 1895000,
+    "listedDate": "2026-03-12",
+    "property": { "bedrooms": 3, "bathsFull": 3, "area": 2100, "type": "Row House" },
+    "address": {
+      "full": "3018 Q Street NW, Georgetown",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20007"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401003",
+    "listPrice": 745000,
+    "previousPrice": 785000,
+    "listedDate": "2026-02-18",
+    "property": { "bedrooms": 2, "bathsFull": 2, "area": 1100, "type": "Condo" },
+    "address": {
+      "full": "1425 Rhode Island Ave NW #305, Logan Circle",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20005"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401004",
+    "listPrice": 525000,
+    "listedDate": "2026-04-22",
+    "property": { "bedrooms": 1, "bathsFull": 1, "area": 720, "type": "Condo" },
+    "address": {
+      "full": "1718 P Street NW #2A, Dupont Circle",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20036"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401005",
+    "listPrice": 1195000,
+    "previousPrice": 1250000,
+    "listedDate": "2026-01-30",
+    "property": { "bedrooms": 3, "bathsFull": 2, "area": 1850, "type": "Row House" },
+    "address": {
+      "full": "1841 Kalorama Road NW, Adams Morgan",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20009"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401006",
+    "listPrice": 1150000,
+    "listedDate": "2026-04-23",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2200, "type": "Row House" },
+    "address": {
+      "full": "1330 Park Road NW, Columbia Heights",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20010"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401007",
+    "listPrice": 895000,
+    "listedDate": "2026-03-04",
+    "property": { "bedrooms": 3, "bathsFull": 2, "area": 1700, "type": "Row House" },
+    "address": {
+      "full": "4209 8th Street NW, Petworth",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20011"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401008",
+    "listPrice": 645000,
+    "listedDate": "2026-04-20",
+    "property": { "bedrooms": 2, "bathsFull": 2, "area": 1050, "type": "Condo" },
+    "address": {
+      "full": "850 H Street NE #410, H Street NE",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20002"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401009",
+    "listPrice": 695000,
+    "previousPrice": 725000,
+    "listedDate": "2026-02-08",
+    "property": { "bedrooms": 2, "bathsFull": 2, "area": 1180, "type": "Condo" },
+    "address": {
+      "full": "1212 4th Street SE #PH3, Navy Yard",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20003"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "DCDC2401010",
+    "listPrice": 985000,
+    "listedDate": "2026-04-24",
+    "property": { "bedrooms": 3, "bathsFull": 2, "area": 1900, "type": "Row House" },
+    "address": {
+      "full": "1745 Lamont Street NW, Mount Pleasant",
+      "city": "Washington",
+      "state": "DC",
+      "postalCode": "20010"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDMC2401011",
+    "listPrice": 1895000,
+    "listedDate": "2026-04-21",
+    "property": { "bedrooms": 5, "bathsFull": 4, "area": 3850, "type": "Single Family" },
+    "address": {
+      "full": "7204 Exfair Road, Bethesda",
+      "city": "Bethesda",
+      "state": "MD",
+      "postalCode": "20814"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDMC2401012",
+    "listPrice": 1595000,
+    "previousPrice": 1650000,
+    "listedDate": "2026-02-27",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 3200, "type": "Single Family" },
+    "address": {
+      "full": "5512 Newport Avenue, Chevy Chase",
+      "city": "Chevy Chase",
+      "state": "MD",
+      "postalCode": "20815"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDMC2401013",
+    "listPrice": 725000,
+    "listedDate": "2026-04-26",
+    "property": { "bedrooms": 3, "bathsFull": 2, "area": 1850, "type": "Single Family" },
+    "address": {
+      "full": "9810 Lorain Avenue, Silver Spring",
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20910"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDMC2401014",
+    "listPrice": 895000,
+    "listedDate": "2026-03-15",
+    "property": { "bedrooms": 4, "bathsFull": 2, "area": 2100, "type": "Single Family" },
+    "address": {
+      "full": "7301 Sycamore Avenue, Takoma Park",
+      "city": "Takoma Park",
+      "state": "MD",
+      "postalCode": "20912"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1605114143030-d3e6ddb5f04b?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDMC2401015",
+    "listPrice": 845000,
+    "previousPrice": 895000,
+    "listedDate": "2026-01-18",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2400, "type": "Single Family" },
+    "address": {
+      "full": "1108 Lincoln Street, Rockville",
+      "city": "Rockville",
+      "state": "MD",
+      "postalCode": "20850"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1592595896616-c37162298647?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDMC2401016",
+    "listPrice": 2495000,
+    "listedDate": "2026-04-19",
+    "property": { "bedrooms": 5, "bathsFull": 4, "area": 4800, "type": "Single Family" },
+    "address": {
+      "full": "11401 Jeffery Court, Potomac",
+      "city": "Potomac",
+      "state": "MD",
+      "postalCode": "20854"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDPG2401017",
+    "listPrice": 625000,
+    "listedDate": "2026-03-22",
+    "property": { "bedrooms": 3, "bathsFull": 2, "area": 1650, "type": "Single Family" },
+    "address": {
+      "full": "4408 Oliver Street, Hyattsville",
+      "city": "Hyattsville",
+      "state": "MD",
+      "postalCode": "20781"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "MDAA2401018",
+    "listPrice": 1295000,
+    "listedDate": "2026-04-22",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2900, "type": "Single Family" },
+    "address": {
+      "full": "212 Prince George Street, Annapolis",
+      "city": "Annapolis",
+      "state": "MD",
+      "postalCode": "21401"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "VAAR2401019",
+    "listPrice": 1195000,
+    "listedDate": "2026-03-08",
+    "property": { "bedrooms": 3, "bathsFull": 2, "area": 1850, "type": "Single Family" },
+    "address": {
+      "full": "2812 N Florida Street, Arlington",
+      "city": "Arlington",
+      "state": "VA",
+      "postalCode": "22201"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "VAAX2401020",
+    "listPrice": 1495000,
+    "listedDate": "2026-04-26",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2350, "type": "Row House" },
+    "address": {
+      "full": "418 Prince Street, Old Town Alexandria",
+      "city": "Alexandria",
+      "state": "VA",
+      "postalCode": "22314"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1605146768851-2acaa68db64f?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "VAFC2401021",
+    "listPrice": 1245000,
+    "previousPrice": 1295000,
+    "listedDate": "2026-02-12",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2700, "type": "Single Family" },
+    "address": {
+      "full": "2105 Oakwood Lane, Falls Church",
+      "city": "Falls Church",
+      "state": "VA",
+      "postalCode": "22043"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "VAFX2401022",
+    "listPrice": 2295000,
+    "listedDate": "2026-03-30",
+    "property": { "bedrooms": 5, "bathsFull": 4, "area": 4400, "type": "Single Family" },
+    "address": {
+      "full": "1205 Mayflower Drive, McLean",
+      "city": "McLean",
+      "state": "VA",
+      "postalCode": "22102"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "VAFX2401023",
+    "listPrice": 1150000,
+    "listedDate": "2026-04-25",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2600, "type": "Single Family" },
+    "address": {
+      "full": "418 Glyndon Street SE, Vienna",
+      "city": "Vienna",
+      "state": "VA",
+      "postalCode": "22180"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "VAFX2401024",
+    "listPrice": 895000,
+    "listedDate": "2026-03-18",
+    "property": { "bedrooms": 4, "bathsFull": 3, "area": 2200, "type": "Townhome" },
+    "address": {
+      "full": "11402 Hollowstone Drive, Reston",
+      "city": "Reston",
+      "state": "VA",
+      "postalCode": "20190"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=1200&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "mlsId": "VAFX2401025",
+    "listPrice": 695000,
+    "listedDate": "2026-04-24",
+    "property": { "bedrooms": 2, "bathsFull": 2, "area": 1320, "type": "Condo" },
+    "address": {
+      "full": "8220 Crestwood Heights Drive #1208, Tysons",
+      "city": "Tysons",
+      "state": "VA",
+      "postalCode": "22102"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&auto=format&fit=crop&q=80"
+    ]
+  }
+]

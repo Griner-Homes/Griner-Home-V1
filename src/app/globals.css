@@ -1,26 +1,139 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand palette (Bauhaus-inspired) */
+  --color-cream: oklch(95% 0.02 85);
+  --color-blue: oklch(52% 0.22 264);
+  --color-yellow: oklch(89% 0.18 95);
+  --color-pink: oklch(82% 0.10 12);
+  --color-orange: oklch(64% 0.21 35);
+  --color-ink: oklch(15% 0.01 264);
+
+  /* Semantic tokens — mapped to brand */
+  --background: var(--color-cream);
+  --foreground: var(--color-ink);
+  --primary: var(--color-blue);
+  --primary-foreground: var(--color-cream);
+  --accent: var(--color-yellow);
+  --accent-foreground: var(--color-ink);
+  --highlight: var(--color-orange);
+  --soft: var(--color-pink);
+
+  --card: oklch(98% 0.01 85);
+  --card-foreground: var(--color-ink);
+  --popover: oklch(98% 0.01 85);
+  --popover-foreground: var(--color-ink);
+
+  --muted: oklch(92% 0.02 85);
+  --muted-foreground: oklch(40% 0.01 264);
+
+  --secondary: oklch(92% 0.02 85);
+  --secondary-foreground: var(--color-ink);
+
+  --border: oklch(85% 0.02 85);
+  --input: oklch(85% 0.02 85);
+  --ring: var(--color-blue);
+
+  --destructive: oklch(0.577 0.245 27.325);
+
+  /* Charts (kept for future) */
+  --chart-1: var(--color-blue);
+  --chart-2: var(--color-yellow);
+  --chart-3: var(--color-orange);
+  --chart-4: var(--color-pink);
+  --chart-5: oklch(0.439 0 0);
+
+  --radius: 0.625rem;
+
+  /* Sidebar tokens (unused yet, kept for compatibility) */
+  --sidebar: oklch(98% 0.01 85);
+  --sidebar-foreground: var(--color-ink);
+  --sidebar-primary: var(--color-blue);
+  --sidebar-primary-foreground: var(--color-cream);
+  --sidebar-accent: oklch(92% 0.02 85);
+  --sidebar-accent-foreground: var(--color-ink);
+  --sidebar-border: oklch(85% 0.02 85);
+  --sidebar-ring: var(--color-blue);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-soft: var(--soft);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Brand color tokens */
+  --color-ink: var(--color-ink);
+  --color-cream: var(--color-cream);
+  --color-blue: var(--color-blue);
+  --color-yellow: var(--color-yellow);
+  --color-pink: var(--color-pink);
+  --color-orange: var(--color-orange);
+
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-fraunces);
+  --font-mono: var(--font-geist-mono);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--color-yellow);
+  color: var(--color-ink);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
 }
