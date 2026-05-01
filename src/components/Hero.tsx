@@ -257,6 +257,27 @@ export default function Hero() {
             ))}
           </div>
         </div>
+
+        {/* Quiz CTA */}
+        <div className="mt-8 sm:mt-10 bg-ink text-cream rounded-3xl px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div className="flex-1">
+            <p className="font-mono text-[10px] uppercase tracking-widest text-accent font-bold mb-1">
+              Not sure where to start?
+            </p>
+            <p className="font-heading text-xl sm:text-2xl font-black leading-tight">
+              Find your neighborhood match in 2 minutes.
+            </p>
+            <p className="text-cream/60 text-sm mt-1">
+              6 questions. Personalized results. A note from Gloria.
+            </p>
+          </div>
+          <a
+            href="/quiz"
+            className="shrink-0 bg-accent text-ink font-bold rounded-full px-6 py-3 hover:bg-yellow-300 transition-colors text-sm whitespace-nowrap"
+          >
+            Take the Quiz →
+          </a>
+        </div>
       </div>
     </section>
   );
