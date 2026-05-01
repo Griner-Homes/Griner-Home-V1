@@ -85,6 +85,26 @@ export default async function ListingsPage({
         )}
       </section>
 
+      {/* Quiz nudge banner */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pb-8">
+        <div className="bg-accent rounded-3xl px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div className="flex-1">
+            <p className="font-bold text-ink leading-snug">
+              Not sure which neighborhood is right for you?
+            </p>
+            <p className="text-ink/60 text-sm mt-0.5">
+              Take our 2-minute relocation quiz for a personalized match.
+            </p>
+          </div>
+          <a
+            href="/quiz"
+            className="shrink-0 bg-ink text-cream font-bold rounded-full px-5 py-2.5 hover:bg-primary transition-colors text-sm whitespace-nowrap"
+          >
+            Find My Neighborhood →
+          </a>
+        </div>
+      </section>
+
       <section className="max-w-7xl mx-auto px-4 sm:px-6 pb-20 sm:pb-24">
         {listings.length === 0 ? (
           <div className="bg-card border border-border rounded-3xl py-24 text-center">
